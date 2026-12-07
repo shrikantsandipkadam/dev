@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 3 — CSS Flexbox Navbar & Cards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <div class="brand">WB26 · Day 3</div>
+      <ul class="nav-links">
+        <li><a href="#cards">Cards</a></li>
+        <li><a href="#dsa">DSA</a></li>
+        <li><a href="#web">Web Dev</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="cards" class="container">
+    <h1>CSS Flexbox — 3-Column Card Layout</h1>
+    <p class="subtitle">Resize the browser window to see flex items wrap cleanly.</p>
+
+    <section class="card-grid">
+      <article class="card">
+        <h2>Flex Container</h2>
+        <p><code>display: flex</code> turns direct children into flexible items along a main axis.</p>
+      </article>
+
+      <article class="card">
+        <h2>Alignment &amp; Gap</h2>
+        <p><code>justify-content</code>, <code>align-items</code>, and <code>gap</code> keep spacing clean without margin hacks.</p>
+      </article>
+
+      <article class="card">
+        <h2>Responsive Wrap</h2>
+        <p><code>flex-wrap: wrap</code> with <code>flex: 1 1 260px</code> adapts cards smoothly across screens.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
