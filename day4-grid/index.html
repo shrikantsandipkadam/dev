@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 4 — CSS Grid Layout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-layout">
+    <header class="topbar">
+      <div class="logo">WB26 · Day 4</div>
+      <span class="tag">CSS Grid</span>
+    </header>
+
+    <aside class="sidebar">
+      <h2>Grid Concepts</h2>
+      <ul>
+        <li><code>display: grid</code></li>
+        <li><code>grid-template-columns</code></li>
+        <li><code>repeat(auto-fit, minmax())</code></li>
+        <li><code>gap</code> &amp; <code>grid-area</code></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>Responsive Grid Dashboard</h1>
+      <p class="subtitle">
+        2D layout with header, sidebar, and auto-fitting cards.
+      </p>
+
+      <section class="card-grid" aria-label="Study Modules">
+        <article class="card">
+          <h2>01 · Two Pointers</h2>
+          <p>Move pointers inward or along monotonic sequences to cut quadratic time to linear time.</p>
+        </article>
+
+        <article class="card">
+          <h2>02 · Sliding Window</h2>
+          <p>Maintain a valid contiguous range while expanding right and adjusting left on violations.</p>
+        </article>
+
+        <article class="card">
+          <h2>03 · Grid Tracks</h2>
+          <p>Define explicit rows and columns with <code>fr</code> units and clean row/column gaps.</p>
+        </article>
+
+        <article class="card">
+          <h2>04 · Auto-Fit</h2>
+          <p><code>minmax(240px, 1fr)</code> adapts column count automatically to available width.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Winter Break 2026 · Day 4 CSS Grid</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,140 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* 2D Page Grid using named areas */
+.page-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+}
+
+.topbar {
+  grid-area: header;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.tag {
+  background-color: #1e293b;
+  color: #38bdf8;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  padding: 1.5rem;
+}
+
+.sidebar h2 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+}
+
+.content {
+  grid-area: main;
+  padding: 1.5rem;
+}
+
+.subtitle {
+  color: #475569;
+  margin-top: 0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Responsive Auto-Fit Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.card h2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+  color: #0f172a;
+}
+
+.card p {
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #e2e8f0;
+  color: #334155;
+  text-align: center;
+  padding: 0.85rem 1rem;
+  font-size: 0.88rem;
+}
+
+code {
+  background-color: #f1f5f9;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.88em;
+}
+
+/* Stack sidebar on smaller screens */
+@media (max-width: 768px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
+  }
+
+  .sidebar {
+    border-right: none;
+    border-top: 1px solid #e2e8f0;
+  }
+}
