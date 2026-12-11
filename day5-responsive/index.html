@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 5 — Responsive Design</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#">WB26 · Day 5</a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#plan">Routine</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Fluid &amp; Responsive UI</h1>
+      <p>Adapts smoothly across mobile, tablet, and desktop viewports.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="features" class="grid-section">
+      <article class="box">
+        <h2>Mobile-First</h2>
+        <p>Base styles target small screens first, then scale up with <code>min-width</code> media queries.</p>
+      </article>
+      <article class="box">
+        <h2><code>clamp()</code> Sizing</h2>
+        <p>Keeps headings readable without awkward jumps between breakpoints.</p>
+      </article>
+      <article class="box">
+        <h2>Touch Targets</h2>
+        <p>Buttons and links stay spacious and easy to tap on phones.</p>
+      </article>
+    </section>
+
+    <section id="plan" class="routine-card">
+      <h2>Daily Practice Flow</h2>
+      <p>Keep code modular, inspect layout in DevTools, and push clean commits to GitHub.</p>
+      <a class="cta-btn" href="#features">Back to Top</a>
+    </section>
+  </main>
+</body>
+</html>
